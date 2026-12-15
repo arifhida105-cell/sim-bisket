@@ -1,0 +1,6 @@
+{
+  "name": "SIM-Briket — Eco Briket Surabaya",
+  "description": "Sistem Informasi Manajemen Produksi dan Pemesanan Briket untuk Eco Briket Surabaya: Green Energy for Culinary.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
